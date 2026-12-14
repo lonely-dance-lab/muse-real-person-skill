@@ -1,0 +1,48 @@
+# Muse 真人感视频配方
+
+让 Muse 出来的人物视频更像真人拍的：先锁人、只写一个核心动态，再按皮肤瑕疵、单一光源、眼神弧线、头发不整理、次级物理运动、相机瑕疵、场景杂物、负面清单逐项写提示词。
+
+## 怎么用
+
+**方法一：发给 Muse App（推荐）**
+
+把这个仓库的链接发给 Muse，跟它说：
+
+```
+学习一下这个仓库里的 SKILL.md，以后做人物视频都按这个配方来，要做出真人感。
+```
+
+学完以后直接跟它说想拍什么，比如「海边，风吹头发，女生慢慢抬眼看镜头」，它会按配方先锁人、定首帧，再生成视频。
+
+**方法二：装进 Agent（Claude Code、Codex 等）**
+
+```bash
+npx skills add lonely-dance-lab/muse-real-person-skill
+```
+
+备选：
+
+```bash
+git clone https://github.com/lonely-dance-lab/muse-real-person-skill.git ~/.claude/skills/muse-real-person
+```
+
+装好后跟 Agent 说「用 Muse 真人感配方，帮我写一条海边吹风的人像视频提示词」，再把提示词拿去 Muse 里生成。
+
+## 十条配方
+
+1. 核心动态一句话定调
+2. 先锁人，再动
+3. 皮肤写瑕疵，不写完美
+4. 景深和灯光是命门
+5. 眼神弧线写死
+6. 不整理头发
+7. 次级运动写物理
+8. 相机瑕疵成套
+9. 场景加杂物
+10. 负面清单单独成段
+
+每条的具体写法、提示词模板和自查清单都在 [SKILL.md](SKILL.md)。
+
+## License
+
+MIT
