@@ -1,8 +1,19 @@
-# Muse Real-Person Video Recipe
+<div align="center">
 
-[中文](README.md) | English
+# ✨ Muse Real-Person Video Recipe
 
-Make Muse videos of people look like real footage: lock the person first, write only one core motion, then build the prompt item by item - skin flaws, a single light source, an eye-movement arc, untouched hair, secondary physics, camera imperfections, everyday clutter and a negative list.
+[简体中文](README.md) · **English**
+
+<a href="#the-ten-rules"><img src="https://img.shields.io/badge/Rules-10-7c3aed?style=for-the-badge" alt="Rules 10"></a> <a href="prompts/en/"><img src="https://img.shields.io/badge/Prompts-90-ec4899?style=for-the-badge" alt="Prompts 90"></a> <a href="README.md"><img src="https://img.shields.io/badge/Language-English%20%C2%B7%20%E4%B8%AD%E6%96%87-0ea5e9?style=for-the-badge" alt="Language English · 中文"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge" alt="License MIT"></a>
+
+Make Muse videos of people look **like they were shot on a phone**, not like CG or a staged poster.<br>
+Send it to Muse once, and every video of a person follows this recipe.
+
+[📖 Full recipe →](SKILL_EN.md) · [🎬 90 prompts →](prompts/en/) · [🎵 Choosing music →](SKILL_EN.md#background-music-optional-decide-by-mood)
+
+</div>
+
+---
 
 ## How to use
 

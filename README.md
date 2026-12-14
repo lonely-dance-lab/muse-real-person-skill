@@ -1,8 +1,19 @@
-# Muse 真人感视频配方
+<div align="center">
 
-中文 | [English](README_EN.md)
+# ✨ Muse 真人感视频配方
 
-让 Muse 出来的人物视频更像真人拍的：先锁人、只写一个核心动态，再按皮肤瑕疵、单一光源、眼神弧线、头发不整理、次级物理运动、相机瑕疵、场景杂物、负面清单逐项写提示词。
+**简体中文** · [English](README_EN.md)
+
+<a href="#十条配方"><img src="https://img.shields.io/badge/%E9%85%8D%E6%96%B9-10%20%E6%9D%A1-7c3aed?style=for-the-badge" alt="配方 10 条"></a> <a href="prompts/"><img src="https://img.shields.io/badge/%E6%8F%90%E7%A4%BA%E8%AF%8D-90%20%E6%9D%A1-ec4899?style=for-the-badge" alt="提示词 90 条"></a> <a href="README_EN.md"><img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E4%B8%AD%E6%96%87%20%C2%B7%20English-0ea5e9?style=for-the-badge" alt="语言 中文 · English"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge" alt="License MIT"></a>
+
+让 Muse 做出来的人物视频，**像手机真拍的**，不像 CG、不像摆拍海报。<br>
+发给 Muse 学一遍，之后做人物视频都按这套配方来。
+
+[📖 完整配方 →](SKILL.md) · [🎬 90 条提示词 →](prompts/) · [🎵 背景音乐怎么选 →](SKILL.md#背景音乐可选按意境决定)
+
+</div>
+
+---
 
 ## 怎么用
 
