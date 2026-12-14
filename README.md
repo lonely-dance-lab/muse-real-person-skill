@@ -45,6 +45,15 @@ git clone https://github.com/lonely-dance-lab/muse-real-person-skill.git ~/.clau
 
 每条的具体写法、提示词模板和自查清单都在 [SKILL.md](SKILL.md)。
 
+## 提示词库
+
+[prompts/](prompts/) 里收了 90 条 Muse 提示词，分成时尚特写、自拍 Vlog、男友 POV、80/90 年代怀旧、转场变装、电影感短片、舞蹈、纪实风光、古风、精选案例 10 类。写自己的提示词前，可以先找一两条风格接近的参考它的写法。
+
+## 参考来源
+
+- 提示词库来自 [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts)（MIT），也就是 [museaigen.com 提示词库](https://www.museaigen.com/zh/gallery) 上公开的提示词。我们只做了分类整理，正文没改，每条保留原页面链接，上游写了原作者的也一并附上。原协议见 [prompts/LICENSE-awesome-muse-prompts](prompts/LICENSE-awesome-muse-prompts)。
+- 十条配方在整理时也参考了这个库里人像类提示词的写法。
+
 ## License
 
-MIT
+MIT（提示词库部分按原仓库的 MIT 协议）
