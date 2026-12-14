@@ -41,6 +41,8 @@ git clone https://github.com/lonely-dance-lab/muse-real-person-skill.git ~/.clau
 9. 场景加杂物
 10. 负面清单单独成段
 
+另外还有背景音乐的选法：按甜美、淡淡的、忧伤、复古这几种意境决定加不加、加什么，也列了能免费下载音乐的地方。
+
 每条的具体写法、提示词模板和自查清单都在 [SKILL.md](SKILL.md)。
 
 ## License
