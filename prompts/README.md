@@ -1,5 +1,7 @@
 # Muse 提示词库（90 条）
 
+[English](en/README.md)
+
 这里收录的 90 条 Muse 提示词来自第三方开源仓库 [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts)，也就是 [museaigen.com 提示词库](https://www.museaigen.com/zh/gallery) 上公开的那一批（83 条视频、7 条图片）。原仓库用的是 MIT 协议，协议原文见 [LICENSE-awesome-muse-prompts](LICENSE-awesome-muse-prompts)。
 
 我们只做了整理：按分类拆成单独的文件，每条保留原页面链接，原仓库写了原作者的也一并附上，提示词正文没有改动。整理时间是 2026-12-15，对应原仓库提交 `14dd8ee`。
