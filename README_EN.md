@@ -64,8 +64,12 @@ The details, prompt template and checklist for each rule are in [SKILL_EN.md](SK
 
 ## Sources
 
-- The prompt library comes from [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts) (MIT), the prompts published on the [museaigen.com prompt gallery](https://www.museaigen.com/gallery). We only sorted them into categories. The text is unchanged, each prompt links to its original page, and to the original author where the upstream lists one. Original license: [prompts/LICENSE-awesome-muse-prompts](prompts/LICENSE-awesome-muse-prompts).
-- The ten rules also drew on how the portrait prompts in that library are written.
+The prompt library is sorted from [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts) (MIT). We only grouped it into categories; the text is unchanged, and each prompt keeps its original link and author. Original license: [prompts/LICENSE-awesome-muse-prompts](prompts/LICENSE-awesome-muse-prompts). The ten rules also drew on how the portrait prompts in that library are written.
+
+## Related
+
+- To make the person talk on camera as a realistic digital human, pair it with [digital-human-real-skill](https://github.com/lonely-dance-lab/digital-human-real-skill).
+- To edit and package the clips afterwards, use the AI edit director skill in [ai-video-guide](https://github.com/lonely-dance-lab/ai-video-guide).
 
 ## License
 

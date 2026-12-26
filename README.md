@@ -64,8 +64,12 @@ git clone https://github.com/lonely-dance-lab/muse-real-person-skill.git ~/.clau
 
 ## 参考来源
 
-- 提示词库来自 [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts)（MIT），也就是 [museaigen.com 提示词库](https://www.museaigen.com/zh/gallery) 上公开的提示词。我们只做了分类整理，正文没改，每条保留原页面链接，上游写了原作者的也一并附上。原协议见 [prompts/LICENSE-awesome-muse-prompts](prompts/LICENSE-awesome-muse-prompts)。
-- 十条配方在整理时也参考了这个库里人像类提示词的写法。
+提示词库整理自 [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts)（MIT），只做了分类，正文未改，每条保留原链接和原作者；原协议见 [prompts/LICENSE-awesome-muse-prompts](prompts/LICENSE-awesome-muse-prompts)。十条配方也参考了其中人像类提示词的写法。
+
+## 相关
+
+- 想让人物开口说话、做真人感数字人口播，可以配合 [digital-human-real-skill](https://github.com/lonely-dance-lab/digital-human-real-skill) 用。
+- 视频生成完要剪辑包装，可以用 [ai-video-guide](https://github.com/lonely-dance-lab/ai-video-guide) 里的「AI 剪辑导演」skill。
 
 ## License
 
